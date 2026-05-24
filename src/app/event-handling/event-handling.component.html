@@ -1,0 +1,26 @@
+<p>event-handling works!</p>
+
+<button (click)="handleEvent($event)">Click</button>
+
+<br><br><br>
+
+<div
+    style="background-color: greenyellow; width: 100px; height: 100px;"
+    (mouseenter)="handleEvent($event)"
+>
+
+</div>
+
+<br><br><br>
+
+<!-- <input type="text" name="txtName" (input)="handleEvent($event)"> -->
+ <h3>User Name is: {{name}}</h3>
+<input type="text" name="txtName" (input)="getName($event)">
+<button (click)="handleSubmit()">Get Name</button>
+
+<hr>
+
+<h3>Email : {{email}}</h3>
+<input type="text" value="{{email}}" #emailField>
+<button (click)="getEmail(emailField.value)">Get Email</button>
+<button (click)="setEmail()">Set Email</button>

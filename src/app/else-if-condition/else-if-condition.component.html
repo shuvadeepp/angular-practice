@@ -1,0 +1,27 @@
+<p>else-if-condition works!</p>
+
+<button (click)="colorSwitch(1)">Red</button>
+<button (click)="colorSwitch(2)">Green</button>
+<button (click)="colorSwitch(3)">Pink</button>
+<button (click)="colorSwitch(4)">Yellow</button>
+<input type="text" (input)="handleInput($event)">
+
+<br><br>
+@if(switch==1){
+    <div style="background-color: red; height: 100px; width: 200px;"></div>
+} 
+@else if(switch==2){
+    <div style="background-color: green; height: 100px; width: 200px;"></div>
+}
+@else if(switch==3){
+    <div style="background-color: pink; height: 100px; width: 200px;"></div>
+}
+@else if(switch==4){
+    <div style="background-color: yellow; height: 100px; width: 200px;"></div>
+}
+@else{
+     <div style="background-color: black; height: 100px; width: 200px;"></div>
+}
+
+
+
