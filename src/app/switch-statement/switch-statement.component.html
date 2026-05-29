@@ -1,0 +1,40 @@
+<p>switch-statement works!</p>
+
+<div>
+    <select (change)="onSelectColor($event)">
+        <option value="0">--Select</option>
+        <option value="1">Red</option>
+        <option value="2">Green</option>
+        <option value="3">Yellow</option>
+    </select>
+
+    <input type="text" (input)="handleTypeColor($event)">
+    <button (click)="handleSearch()">search</button>
+</div>
+<br><br><br><br><br><br><hr>
+@switch(color){ 
+    @case('1'){
+        <h1>red</h1>
+    } 
+    @case('2'){
+        <h1>green</h1>
+    }
+    @case('3'){
+        <h1>yellow</h1>
+    }
+    
+}
+
+@if(color == 'red'){
+    <h1>red</h1>
+}
+@else if(color == 'green'){
+    <h1>green</h1>
+}
+@else if(color == 'yellow'){
+    <h1>yellow</h1>
+} 
+<!-- @else{
+    <h1>No Color</h1>
+} -->
+   

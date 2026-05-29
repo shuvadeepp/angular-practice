@@ -1,0 +1,15 @@
+<p>for-loop-statement works!</p>
+ 
+
+<div>
+    <select (change)="handleSelectedName($event)">
+    <option value="0">--select--</option>
+     
+    <!-- @for(item of usersObj; track item; let i = $index){ -->
+    @for(item of usersObj | keyvalue; track item.key){
+        <option [value]="item.key">{{item.value}}</option>
+    }
+    </select>
+
+    <h2>Selected Name: {{getName}}</h2>
+</div>

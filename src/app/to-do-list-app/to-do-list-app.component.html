@@ -1,0 +1,27 @@
+<p>to-do-list-app works!</p>
+
+
+<input type="text" placeholder="Enter New Task!" [(ngModel)]="task"  >
+<button (click)="handleAddTask()">Add Task</button> <b> | </b>
+<button (click)="handleUndoTask()" [disabled]="removedTasks.length === 0">  Undo last record </button>
+
+<br><br><br>
+ 
+<table style="border: 1px solid black; border-collapse: collapse;">
+    <tr>
+        <th style="border: 1px solid black; padding: 8px;">Sl#</th>
+        <th style="border: 1px solid black; padding: 8px;">Tasks</th>
+        <th style="border: 1px solid black; padding: 8px;">Delete</th> 
+    </tr>
+    <tbody>
+        @for(tasks of taskList; track tasks.id){
+        <tr> 
+            <td style="border: 1px solid black; padding: 8px;">{{tasks.id}}</td>
+            <td style="border: 1px solid black; padding: 8px;">{{tasks.task}}</td> 
+            <td><button (click)="handleRemoveTask(tasks.id)">Remove</button></td> 
+        </tr> 
+        }
+    </tbody>
+ </table>
+ 
+ 

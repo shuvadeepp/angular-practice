@@ -1,0 +1,10 @@
+<p>loop-contextual works!</p>
+
+@for(user of users; track user; let i = $index; let f = $first; let l = $last;){
+    @if(f || l){
+        <h3 style="background-color: red;"> {{i+1}} - {{user}}</h3>
+    }@else{
+        <h3 style="background-color: rgb(7, 255, 7);"> {{i+1}} - {{user}}</h3>
+    }
+    
+}
