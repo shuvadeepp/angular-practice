@@ -12,10 +12,12 @@ import { EffectInAngularComponent } from './effect-in-angular/effect-in-angular.
 import { LoopContextualComponent } from './loop-contextual/loop-contextual.component';
 import { TwowayBindingComponent } from './twoway-binding/twoway-binding.component';
 import { ToDoListAppComponent } from './to-do-list-app/to-do-list-app.component';
+import { DynamicStyleComponent } from './dynamic-style/dynamic-style.component';
+import { DirectiveComponent } from './directive/directive.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, LoginComponent, SignUpComponent, ProfileComponent, CounterAppComponent, EventHandlingComponent, SwitchStatementComponent, ForLoopStatementComponent, SignalLearningComponent, EffectInAngularComponent, LoopContextualComponent, TwowayBindingComponent, ToDoListAppComponent],
+  imports: [RouterOutlet, LoginComponent, SignUpComponent, ProfileComponent, CounterAppComponent, EventHandlingComponent, SwitchStatementComponent, ForLoopStatementComponent, SignalLearningComponent, EffectInAngularComponent, LoopContextualComponent, TwowayBindingComponent, ToDoListAppComponent, DynamicStyleComponent, DirectiveComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })

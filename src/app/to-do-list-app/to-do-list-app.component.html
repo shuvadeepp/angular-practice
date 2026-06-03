@@ -5,6 +5,10 @@
 <button (click)="handleAddTask()">Add Task</button> <b> | </b>
 <button (click)="handleUndoTask()" [disabled]="removedTasks.length === 0">  Undo last record </button>
 
+@if(errMessage){
+    <p style="color: red;">{{ errMessage }}</p>
+}
+
 <br><br><br>
  
 <table style="border: 1px solid black; border-collapse: collapse;">
