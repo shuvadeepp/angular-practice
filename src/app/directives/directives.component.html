@@ -1,0 +1,46 @@
+<p>directives works!</p>
+
+<!-- <ul>
+    <li *ngFor="let userdata of student_data">NAME: {{userdata.uname}}, AGE: {{userdata.uage}} </li>
+</ul>
+
+<select>
+    <option value="">--Select--</option>
+    <option *ngFor="let userdata of student_data"> {{userdata.uname}}</option>
+</select> -->
+
+<div *ngIf="checkLogged; else elseBlock">
+
+
+<div *ngFor="let student of student_data; trackBy: trackByEmail let i=index">
+
+  <!-- Outer: Student Info -->
+    
+  <h3>({{i+1}}) - {{ student.uname }} (Age: {{ student.uage }})</h3>
+  <p>{{ student.uemail }}</p>
+
+  <!-- Inner: Nested courses array -->
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Course ID</th>
+        <th>Course Name</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let course of student.courses; trackBy: trackByCid">
+        <td>{{ course.cid }}</td>
+        <td>{{ course.cname }}</td>
+        <td>{{ course.grade }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr/>
+</div>
+
+</div>
+<ng-template #elseBlock>
+    <p>Good Bye...</p>
+</ng-template>
